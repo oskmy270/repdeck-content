@@ -1,0 +1,79 @@
+{
+  "id": "legday",
+  "name": "Leg Day",
+  "description": "Squats, lunges and jumps.",
+  "productID": "com.myrberg.repdeck.deck2",
+  "numbers": {
+    "2": {
+      "id": "squats",
+      "name": "Squats"
+    },
+    "3": {
+      "id": "lunges",
+      "name": "Lunges"
+    },
+    "4": {
+      "id": "glute-bridges",
+      "name": "Glute bridges"
+    },
+    "5": {
+      "id": "sumo-squats",
+      "name": "Sumo squats"
+    },
+    "6": {
+      "id": "side-lunges",
+      "name": "Side lunges"
+    },
+    "7": {
+      "id": "jump-squats",
+      "name": "Jump squats"
+    },
+    "8": {
+      "id": "reverse-lunges",
+      "name": "Reverse lunges"
+    },
+    "9": {
+      "id": "wall-sit",
+      "name": "Wall sit",
+      "unit": "seconds"
+    },
+    "10": {
+      "id": "skater-jumps",
+      "name": "Skater jumps"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "calf-raises",
+      "name": "Calf raises",
+      "count": 100
+    },
+    "Q": {
+      "id": "squat-pulses",
+      "name": "Squat pulses",
+      "count": 50
+    },
+    "K": {
+      "id": "bulgarian-split-squats",
+      "name": "Bulgarian split squats",
+      "count": 30
+    },
+    "A": {
+      "id": "burpees",
+      "name": "Burpees",
+      "count": 20
+    }
+  },
+  "jokers": [
+    {
+      "id": "pistol-squats",
+      "name": "Pistol squats",
+      "count": 10
+    },
+    {
+      "id": "jump-lunges",
+      "name": "Jump lunges",
+      "count": 30
+    }
+  ]
+}

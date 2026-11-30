@@ -1,0 +1,80 @@
+{
+  "id": "upperbody",
+  "name": "Upper Body",
+  "description": "Push-up variations, dips and shoulders.",
+  "productID": "com.myrberg.repdeck.deck4",
+  "numbers": {
+    "2": {
+      "id": "pushups",
+      "name": "Push-ups"
+    },
+    "3": {
+      "id": "tricep-dips",
+      "name": "Tricep dips"
+    },
+    "4": {
+      "id": "pike-pushups",
+      "name": "Pike push-ups"
+    },
+    "5": {
+      "id": "wide-pushups",
+      "name": "Wide push-ups"
+    },
+    "6": {
+      "id": "diamond-pushups",
+      "name": "Diamond push-ups"
+    },
+    "7": {
+      "id": "plank-shoulder-taps",
+      "name": "Plank shoulder taps"
+    },
+    "8": {
+      "id": "arm-circles",
+      "name": "Arm circles"
+    },
+    "9": {
+      "id": "superman-pulls",
+      "name": "Superman pulls"
+    },
+    "10": {
+      "id": "inchworms",
+      "name": "Inchworms"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "plank-up-downs",
+      "name": "Plank up-downs",
+      "count": 40
+    },
+    "Q": {
+      "id": "plank",
+      "name": "Plank",
+      "count": 60,
+      "unit": "seconds"
+    },
+    "K": {
+      "id": "pushup-to-t",
+      "name": "Push-up to T",
+      "count": 20
+    },
+    "A": {
+      "id": "burpees",
+      "name": "Burpees",
+      "count": 20
+    }
+  },
+  "jokers": [
+    {
+      "id": "clap-pushups",
+      "name": "Clap push-ups",
+      "count": 10
+    },
+    {
+      "id": "bear-crawl",
+      "name": "Bear crawl",
+      "count": 45,
+      "unit": "seconds"
+    }
+  ]
+}

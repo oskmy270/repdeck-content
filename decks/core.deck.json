@@ -1,0 +1,81 @@
+{
+  "id": "core",
+  "name": "Core Crusher",
+  "description": "Abs, obliques and planks.",
+  "productID": "com.myrberg.repdeck.deck3",
+  "numbers": {
+    "2": {
+      "id": "crunches",
+      "name": "Crunches"
+    },
+    "3": {
+      "id": "bicycle-crunches",
+      "name": "Bicycle crunches"
+    },
+    "4": {
+      "id": "leg-raises",
+      "name": "Leg raises"
+    },
+    "5": {
+      "id": "flutter-kicks",
+      "name": "Flutter kicks"
+    },
+    "6": {
+      "id": "russian-twists",
+      "name": "Russian twists"
+    },
+    "7": {
+      "id": "dead-bugs",
+      "name": "Dead bugs"
+    },
+    "8": {
+      "id": "heel-taps",
+      "name": "Heel taps"
+    },
+    "9": {
+      "id": "plank-shoulder-taps",
+      "name": "Plank shoulder taps"
+    },
+    "10": {
+      "id": "mountain-climbers",
+      "name": "Mountain climbers"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "plank",
+      "name": "Plank",
+      "count": 60,
+      "unit": "seconds"
+    },
+    "Q": {
+      "id": "v-ups",
+      "name": "V-ups",
+      "count": 30
+    },
+    "K": {
+      "id": "side-plank",
+      "name": "Side plank",
+      "count": 45,
+      "unit": "seconds"
+    },
+    "A": {
+      "id": "burpees",
+      "name": "Burpees",
+      "count": 20
+    }
+  },
+  "jokers": [
+    {
+      "id": "hollow-hold",
+      "name": "Hollow hold",
+      "count": 45,
+      "unit": "seconds"
+    },
+    {
+      "id": "windshield-wipers",
+      "name": "Windshield wipers",
+      "count": 20
+    }
+  ]
+}

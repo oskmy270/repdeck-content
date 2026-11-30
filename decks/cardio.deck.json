@@ -1,0 +1,80 @@
+{
+  "id": "cardio",
+  "name": "Cardio Blast",
+  "description": "Get the heart rate up. Jumping guaranteed.",
+  "productID": "com.myrberg.repdeck.deck5",
+  "numbers": {
+    "2": {
+      "id": "jumping-jacks",
+      "name": "Jumping jacks"
+    },
+    "3": {
+      "id": "high-knees",
+      "name": "High knees"
+    },
+    "4": {
+      "id": "butt-kicks",
+      "name": "Butt kicks"
+    },
+    "5": {
+      "id": "skater-jumps",
+      "name": "Skater jumps"
+    },
+    "6": {
+      "id": "mountain-climbers",
+      "name": "Mountain climbers"
+    },
+    "7": {
+      "id": "jump-squats",
+      "name": "Jump squats"
+    },
+    "8": {
+      "id": "fast-feet",
+      "name": "Fast feet"
+    },
+    "9": {
+      "id": "seal-jacks",
+      "name": "Seal jacks"
+    },
+    "10": {
+      "id": "lateral-shuffles",
+      "name": "Lateral shuffles"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "jump-rope",
+      "name": "Jump rope",
+      "count": 100
+    },
+    "Q": {
+      "id": "sprint-in-place",
+      "name": "Sprint in place",
+      "count": 60,
+      "unit": "seconds"
+    },
+    "K": {
+      "id": "tuck-jumps",
+      "name": "Tuck jumps",
+      "count": 30
+    },
+    "A": {
+      "id": "burpees",
+      "name": "Burpees",
+      "count": 20
+    }
+  },
+  "jokers": [
+    {
+      "id": "burpee-tuck-jumps",
+      "name": "Burpee tuck jumps",
+      "count": 15
+    },
+    {
+      "id": "bear-crawl",
+      "name": "Bear crawl",
+      "count": 60,
+      "unit": "seconds"
+    }
+  ]
+}
