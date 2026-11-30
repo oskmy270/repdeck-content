@@ -3,6 +3,7 @@
   "name": "Mobility",
   "description": "Stretches and holds for recovery days.",
   "productID": "com.myrberg.repdeck.deck6",
+  "published": false,
   "numbers": {
     "2": {
       "id": "cat-cow",

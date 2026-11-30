@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Builds catalog.json (what the Rep Deck app downloads) from decks/*.deck.json and bundles.json.
 
+Only decks and bundles with "published": true go into catalog.json. Keep a deck unpublished until its
+in-app purchase is approved: App Review and TestFlight can see draft purchases, so an unpublished
+deck must not be in the catalog.
+
 Run it after changing a deck, then commit and push:
 
     python3 build_catalog.py
@@ -53,7 +57,10 @@ def main():
         except json.JSONDecodeError as error:
             sys.exit(f"{path.name}: not valid JSON ({error})")
         check_deck(path, deck)
-        decks.append(deck)
+        if deck.get("published") is True:
+            decks.append(deck)
+        else:
+            print(f"  not published: {path.name}")
 
     ids = [d["id"] for d in decks]
     if len(ids) != len(set(ids)):
@@ -62,7 +69,8 @@ def main():
     if len(product_ids) != len(set(product_ids)):
         sys.exit("Two decks share the same \"productID\"")
 
-    bundles = json.loads((ROOT / "bundles.json").read_text(encoding="utf-8")).get("bundles", [])
+    all_bundles = json.loads((ROOT / "bundles.json").read_text(encoding="utf-8")).get("bundles", [])
+    bundles = [b for b in all_bundles if b.get("published") is True]
     known = set(ids) | {"classic"}  # Classic is built into the app
     for bundle in bundles:
         unknown = [i for i in bundle.get("deckIDs", []) if i not in known]

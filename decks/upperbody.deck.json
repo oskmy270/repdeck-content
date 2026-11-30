@@ -3,6 +3,7 @@
   "name": "Upper Body",
   "description": "Push-up variations, dips and shoulders.",
   "productID": "com.myrberg.repdeck.deck4",
+  "published": false,
   "numbers": {
     "2": {
       "id": "pushups",

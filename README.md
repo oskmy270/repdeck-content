@@ -26,8 +26,10 @@ Classic is built into the app and isn't listed here.
 1. Give the deck the next product ID, e.g. `com.myrberg.repdeck.deck7`.
 2. In App Store Connect, create a Non-Consumable with that product ID, a price, a display name,
    a description and a review screenshot, and submit it for review.
-3. Push the deck here any time. The app only shows a deck in the shop once its product is
-   available in the App Store, so it stays hidden until Apple approves the purchase.
+3. Keep `"published": false` in the deck file until Apple approves the purchase, then set it to
+   `true`, run `build_catalog.py` and push. (App Review and TestFlight can see draft purchases,
+   so a deck must stay unpublished until its purchase is approved.) The same goes for bundles in
+   `bundles.json`: publish a bundle only when its purchase and all its decks are approved.
 
 | Product ID | Deck |
 |---|---|

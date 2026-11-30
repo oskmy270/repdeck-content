@@ -3,6 +3,7 @@
   "name": "Cardio Blast",
   "description": "Get the heart rate up. Jumping guaranteed.",
   "productID": "com.myrberg.repdeck.deck5",
+  "published": false,
   "numbers": {
     "2": {
       "id": "jumping-jacks",

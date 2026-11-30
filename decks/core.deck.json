@@ -3,6 +3,7 @@
   "name": "Core Crusher",
   "description": "Abs, obliques and planks.",
   "productID": "com.myrberg.repdeck.deck3",
+  "published": false,
   "numbers": {
     "2": {
       "id": "crunches",

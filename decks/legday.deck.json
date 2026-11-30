@@ -3,6 +3,7 @@
   "name": "Leg Day",
   "description": "Squats, lunges and jumps.",
   "productID": "com.myrberg.repdeck.deck2",
+  "published": false,
   "numbers": {
     "2": {
       "id": "squats",
