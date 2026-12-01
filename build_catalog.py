@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds catalog.json (what the Rep Deck app downloads) from decks/*.deck.json and bundles.json.
+"""Builds catalog.json (what the Shuffle Burn app downloads) from decks/*.deck.json and bundles.json.
 
 Only decks and bundles with "published": true go into catalog.json. Keep a deck unpublished until its
 in-app purchase is approved: App Review and TestFlight can see draft purchases, so an unpublished

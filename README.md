@@ -1,6 +1,6 @@
-# Rep Deck content
+# Shuffle Burn content
 
-The online deck catalog for the Rep Deck app, served by GitHub Pages at
+The online deck catalog for the Shuffle Burn app, served by GitHub Pages at
 `https://oskmy270.github.io/repdeck-content/catalog.json`.
 The app downloads it at launch, so decks can be added or changed without an app update.
 
