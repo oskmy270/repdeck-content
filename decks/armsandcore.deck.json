@@ -3,7 +3,7 @@
   "name": "Focus Arms and Core",
   "description": "Work those abs, Kettlebell and Dumbbells needed",
   "productID": "com.myrberg.repdeck.deck2",
-  "published": true,
+  "published": false,
   "numbers": {
     "2": {
       "id": "plank-taps",
