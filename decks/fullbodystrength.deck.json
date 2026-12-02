@@ -1,0 +1,75 @@
+{
+  "id": "fullbodystrength",
+  "name": "Full Body: Strength",
+  "description": "Strength from top to toe. A kettlebell, dumbbells, a barbell and a jump rope needed.",
+  "productID": "com.myrberg.repdeck.deck8",
+  "published": true,
+  "numbers": {
+    "2": {
+      "id": "kb-swings-double",
+      "name": "Kettlebell swings (double reps)"
+    },
+    "3": {
+      "id": "renegade-rows",
+      "name": "Renegade rows (Dumbbell)"
+    },
+    "4": {
+      "id": "front-squats-barbell",
+      "name": "Front squats (Barbell)"
+    },
+    "5": {
+      "id": "hammer-curls",
+      "name": "Hammer curls (Dumbbell)"
+    },
+    "6": {
+      "id": "db-snatch",
+      "name": "Snatch (Dumbbell)"
+    },
+    "7": {
+      "id": "kb-rows",
+      "name": "Kettlebell rows"
+    },
+    "8": {
+      "id": "tricep-extensions",
+      "name": "Tricep extensions"
+    },
+    "9": {
+      "id": "around-the-world",
+      "name": "Around the world (Kettlebell)"
+    },
+    "10": {
+      "id": "kb-march",
+      "name": "Kettlebell march (per arm)"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "kb-swings",
+      "name": "Kettlebell swings",
+      "count": 20
+    },
+    "Q": {
+      "id": "burpees",
+      "name": "Burpees",
+      "count": 10
+    },
+    "K": {
+      "id": "wall-sit",
+      "name": "Wall sit",
+      "count": 60,
+      "unit": "seconds"
+    },
+    "A": {
+      "id": "jump-rope",
+      "name": "Jump rope",
+      "count": 100
+    }
+  },
+  "jokers": [
+    {
+      "id": "devil-press",
+      "name": "Devil press (Dumbbell)",
+      "count": 10
+    }
+  ]
+}

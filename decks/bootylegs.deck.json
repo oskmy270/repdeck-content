@@ -1,0 +1,75 @@
+{
+  "id": "bootylegs",
+  "name": "Booty & Legs",
+  "description": "Legs and glutes. A resistance band, dumbbells and a step or low box needed.",
+  "productID": "com.myrberg.repdeck.deck6",
+  "published": true,
+  "numbers": {
+    "2": {
+      "id": "curtsey-lunges",
+      "name": "Curtsey lunges"
+    },
+    "3": {
+      "id": "sumo-squat-calf-raise",
+      "name": "Sumo squats with calf raise"
+    },
+    "4": {
+      "id": "bulgarian-split-squats",
+      "name": "Bulgarian split squats"
+    },
+    "5": {
+      "id": "glute-bridges-band",
+      "name": "Glute bridges with band"
+    },
+    "6": {
+      "id": "fire-hydrants",
+      "name": "Fire hydrants (per side)"
+    },
+    "7": {
+      "id": "donkey-kicks",
+      "name": "Donkey kicks"
+    },
+    "8": {
+      "id": "side-lunges",
+      "name": "Lateral lunges"
+    },
+    "9": {
+      "id": "squats-twist",
+      "name": "Squats with twist"
+    },
+    "10": {
+      "id": "db-step-ups",
+      "name": "Step-ups (Dumbbell)"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "wall-sit",
+      "name": "Wall sit",
+      "count": 60,
+      "unit": "seconds"
+    },
+    "Q": {
+      "id": "calf-raises",
+      "name": "Calf raises",
+      "count": 100
+    },
+    "K": {
+      "id": "jump-squats",
+      "name": "Squat jumps",
+      "count": 20
+    },
+    "A": {
+      "id": "front-squats-db",
+      "name": "Front squats (Dumbbell)",
+      "count": 10
+    }
+  },
+  "jokers": [
+    {
+      "id": "jump-lunges",
+      "name": "Jump lunges",
+      "count": 20
+    }
+  ]
+}

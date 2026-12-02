@@ -1,0 +1,75 @@
+{
+  "id": "highcardio",
+  "name": "High Cardio",
+  "description": "Jump, sprint and sweat. A low box and a jump rope needed.",
+  "productID": "com.myrberg.repdeck.deck4",
+  "published": true,
+  "numbers": {
+    "2": {
+      "id": "jumping-jacks",
+      "name": "Jumping jacks"
+    },
+    "3": {
+      "id": "jump-squats",
+      "name": "Squat jumps"
+    },
+    "4": {
+      "id": "burpees",
+      "name": "Burpees"
+    },
+    "5": {
+      "id": "mountain-climbers",
+      "name": "Mountain climbers"
+    },
+    "6": {
+      "id": "high-knees",
+      "name": "High knees (per leg)"
+    },
+    "7": {
+      "id": "box-jumps",
+      "name": "Box jumps"
+    },
+    "8": {
+      "id": "jump-lunges",
+      "name": "Jump lunges"
+    },
+    "9": {
+      "id": "box-jump-overs",
+      "name": "Box jump overs"
+    },
+    "10": {
+      "id": "burpee-box-jumps",
+      "name": "Burpee + jump onto low box"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "jump-rope",
+      "name": "Jump rope",
+      "count": 100
+    },
+    "Q": {
+      "id": "tuck-jumps",
+      "name": "Tuck jumps",
+      "count": 20
+    },
+    "K": {
+      "id": "burpees",
+      "name": "Burpees",
+      "count": 10
+    },
+    "A": {
+      "id": "jumping-jacks",
+      "name": "Jumping jacks",
+      "count": 60,
+      "unit": "seconds"
+    }
+  },
+  "jokers": [
+    {
+      "id": "burpee-tuck-jumps",
+      "name": "Burpee tuck jumps",
+      "count": 10
+    }
+  ]
+}

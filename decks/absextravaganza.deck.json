@@ -1,0 +1,75 @@
+{
+  "id": "absextravaganza",
+  "name": "Abs Extravaganza",
+  "description": "Abs, obliques and planks. An exercise ball and a weight plate needed.",
+  "productID": "com.myrberg.repdeck.deck5",
+  "published": true,
+  "numbers": {
+    "2": {
+      "id": "situps",
+      "name": "Sit-ups"
+    },
+    "3": {
+      "id": "bicycle-crunches",
+      "name": "Bicycle crunches"
+    },
+    "4": {
+      "id": "leg-raises",
+      "name": "Leg raises"
+    },
+    "5": {
+      "id": "bent-leg-jackknives",
+      "name": "Bent-leg jackknives"
+    },
+    "6": {
+      "id": "knee-tucks",
+      "name": "Knee tucks"
+    },
+    "7": {
+      "id": "penguin",
+      "name": "Penguin taps (per side)"
+    },
+    "8": {
+      "id": "plank-twists",
+      "name": "Plank twists"
+    },
+    "9": {
+      "id": "plank-dips",
+      "name": "Plank dips"
+    },
+    "10": {
+      "id": "leg-lowers-knee-tuck",
+      "name": "Leg lowers with knee tuck"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "plank",
+      "name": "Plank",
+      "count": 60,
+      "unit": "seconds"
+    },
+    "Q": {
+      "id": "situps-ball",
+      "name": "Sit-ups with ball",
+      "count": 30
+    },
+    "K": {
+      "id": "situps-plate",
+      "name": "Sit-ups with plate (right, middle, left)",
+      "count": 30
+    },
+    "A": {
+      "id": "lunge-chops",
+      "name": "Lunge chops",
+      "count": 20
+    }
+  },
+  "jokers": [
+    {
+      "id": "v-ups",
+      "name": "V-ups",
+      "count": 15
+    }
+  ]
+}

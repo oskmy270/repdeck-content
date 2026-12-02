@@ -2,15 +2,17 @@
   "bundles": [
     {
       "productID": "com.myrberg.repdeck.bundle1",
-      "name": "Launch Bundle",
-      "description": "All six launch decks in one purchase.",
+      "name": "All Decks Bundle",
+      "description": "Every deck in one purchase.",
       "deckIDs": [
         "classic",
-        "legday",
-        "core",
-        "upperbody",
-        "cardio",
-        "mobility"
+        "armsandcore",
+        "armsandglutes",
+        "highcardio",
+        "absextravaganza",
+        "bootylegs",
+        "fullbodyhome",
+        "fullbodystrength"
       ],
       "published": false
     }

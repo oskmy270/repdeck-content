@@ -1,0 +1,76 @@
+{
+  "id": "fullbodyhome",
+  "name": "Full Body: Home",
+  "description": "Home friendly, a bit of everything. A resistance band, a jump rope and a chair for dips needed.",
+  "productID": "com.myrberg.repdeck.deck7",
+  "published": true,
+  "numbers": {
+    "2": {
+      "id": "pushups",
+      "name": "Push-ups"
+    },
+    "3": {
+      "id": "squats",
+      "name": "Squats"
+    },
+    "4": {
+      "id": "glute-bridges-band",
+      "name": "Glute bridges with band"
+    },
+    "5": {
+      "id": "situps",
+      "name": "Sit-ups"
+    },
+    "6": {
+      "id": "lunges",
+      "name": "Lunges"
+    },
+    "7": {
+      "id": "tricep-dips",
+      "name": "Tricep dips"
+    },
+    "8": {
+      "id": "jumping-jacks",
+      "name": "Jumping jacks"
+    },
+    "9": {
+      "id": "hindu-pushups",
+      "name": "Hindu push-ups"
+    },
+    "10": {
+      "id": "jump-squats",
+      "name": "Squat jumps"
+    }
+  },
+  "faces": {
+    "J": {
+      "id": "wall-sit",
+      "name": "Wall sit",
+      "count": 60,
+      "unit": "seconds"
+    },
+    "Q": {
+      "id": "plank",
+      "name": "Plank",
+      "count": 60,
+      "unit": "seconds"
+    },
+    "K": {
+      "id": "burpees",
+      "name": "Burpees",
+      "count": 10
+    },
+    "A": {
+      "id": "jump-rope",
+      "name": "Jump rope",
+      "count": 100
+    }
+  },
+  "jokers": [
+    {
+      "id": "plank-up-downs",
+      "name": "Plank up-downs",
+      "count": 20
+    }
+  ]
+}

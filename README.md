@@ -36,11 +36,11 @@ Classic is built into the app and isn't listed here.
 | `com.myrberg.repdeck.deck1` | Classic (in the app) |
 | `com.myrberg.repdeck.deck2` | Focus Arms and Core |
 | `com.myrberg.repdeck.deck3` | Focus Arms and Glutes |
-| `com.myrberg.repdeck.deck4` | Upper Body |
-| `com.myrberg.repdeck.deck5` | Cardio Blast |
-| `com.myrberg.repdeck.deck6` | Mobility |
-| `com.myrberg.repdeck.deck7` | Leg Day |
-| `com.myrberg.repdeck.deck8` | Core Crusher |
-| `com.myrberg.repdeck.bundle1` | Launch Bundle (decks 1–6) |
+| `com.myrberg.repdeck.deck4` | High Cardio |
+| `com.myrberg.repdeck.deck5` | Abs Extravaganza |
+| `com.myrberg.repdeck.deck6` | Booty & Legs |
+| `com.myrberg.repdeck.deck7` | Full Body: Home |
+| `com.myrberg.repdeck.deck8` | Full Body: Strength |
+| `com.myrberg.repdeck.bundle1` | All Decks Bundle (decks 1–8) |
 
 Keep each product ID pointing at the same deck once it has been sold.

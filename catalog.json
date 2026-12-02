@@ -1,6 +1,81 @@
 {
  "decks": [
   {
+   "id": "absextravaganza",
+   "name": "Abs Extravaganza",
+   "description": "Abs, obliques and planks. An exercise ball and a weight plate needed.",
+   "productID": "com.myrberg.repdeck.deck5",
+   "published": true,
+   "numbers": {
+    "2": {
+     "id": "situps",
+     "name": "Sit-ups"
+    },
+    "3": {
+     "id": "bicycle-crunches",
+     "name": "Bicycle crunches"
+    },
+    "4": {
+     "id": "leg-raises",
+     "name": "Leg raises"
+    },
+    "5": {
+     "id": "bent-leg-jackknives",
+     "name": "Bent-leg jackknives"
+    },
+    "6": {
+     "id": "knee-tucks",
+     "name": "Knee tucks"
+    },
+    "7": {
+     "id": "penguin",
+     "name": "Penguin taps (per side)"
+    },
+    "8": {
+     "id": "plank-twists",
+     "name": "Plank twists"
+    },
+    "9": {
+     "id": "plank-dips",
+     "name": "Plank dips"
+    },
+    "10": {
+     "id": "leg-lowers-knee-tuck",
+     "name": "Leg lowers with knee tuck"
+    }
+   },
+   "faces": {
+    "J": {
+     "id": "plank",
+     "name": "Plank",
+     "count": 60,
+     "unit": "seconds"
+    },
+    "Q": {
+     "id": "situps-ball",
+     "name": "Sit-ups with ball",
+     "count": 30
+    },
+    "K": {
+     "id": "situps-plate",
+     "name": "Sit-ups with plate (right, middle, left)",
+     "count": 30
+    },
+    "A": {
+     "id": "lunge-chops",
+     "name": "Lunge chops",
+     "count": 20
+    }
+   },
+   "jokers": [
+    {
+     "id": "v-ups",
+     "name": "V-ups",
+     "count": 15
+    }
+   ]
+  },
+  {
    "id": "armsandcore",
    "name": "Focus Arms and Core",
    "description": "Work those abs, Kettlebell and Dumbbells needed",
@@ -135,6 +210,307 @@
      "count": 10
     }
    }
+  },
+  {
+   "id": "bootylegs",
+   "name": "Booty & Legs",
+   "description": "Legs and glutes. A resistance band, dumbbells and a step or low box needed.",
+   "productID": "com.myrberg.repdeck.deck6",
+   "published": true,
+   "numbers": {
+    "2": {
+     "id": "curtsey-lunges",
+     "name": "Curtsey lunges"
+    },
+    "3": {
+     "id": "sumo-squat-calf-raise",
+     "name": "Sumo squats with calf raise"
+    },
+    "4": {
+     "id": "bulgarian-split-squats",
+     "name": "Bulgarian split squats"
+    },
+    "5": {
+     "id": "glute-bridges-band",
+     "name": "Glute bridges with band"
+    },
+    "6": {
+     "id": "fire-hydrants",
+     "name": "Fire hydrants (per side)"
+    },
+    "7": {
+     "id": "donkey-kicks",
+     "name": "Donkey kicks"
+    },
+    "8": {
+     "id": "side-lunges",
+     "name": "Lateral lunges"
+    },
+    "9": {
+     "id": "squats-twist",
+     "name": "Squats with twist"
+    },
+    "10": {
+     "id": "db-step-ups",
+     "name": "Step-ups (Dumbbell)"
+    }
+   },
+   "faces": {
+    "J": {
+     "id": "wall-sit",
+     "name": "Wall sit",
+     "count": 60,
+     "unit": "seconds"
+    },
+    "Q": {
+     "id": "calf-raises",
+     "name": "Calf raises",
+     "count": 100
+    },
+    "K": {
+     "id": "jump-squats",
+     "name": "Squat jumps",
+     "count": 20
+    },
+    "A": {
+     "id": "front-squats-db",
+     "name": "Front squats (Dumbbell)",
+     "count": 10
+    }
+   },
+   "jokers": [
+    {
+     "id": "jump-lunges",
+     "name": "Jump lunges",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "fullbodyhome",
+   "name": "Full Body: Home",
+   "description": "Home friendly, a bit of everything. A resistance band, a jump rope and a chair for dips needed.",
+   "productID": "com.myrberg.repdeck.deck7",
+   "published": true,
+   "numbers": {
+    "2": {
+     "id": "pushups",
+     "name": "Push-ups"
+    },
+    "3": {
+     "id": "squats",
+     "name": "Squats"
+    },
+    "4": {
+     "id": "glute-bridges-band",
+     "name": "Glute bridges with band"
+    },
+    "5": {
+     "id": "situps",
+     "name": "Sit-ups"
+    },
+    "6": {
+     "id": "lunges",
+     "name": "Lunges"
+    },
+    "7": {
+     "id": "tricep-dips",
+     "name": "Tricep dips"
+    },
+    "8": {
+     "id": "jumping-jacks",
+     "name": "Jumping jacks"
+    },
+    "9": {
+     "id": "hindu-pushups",
+     "name": "Hindu push-ups"
+    },
+    "10": {
+     "id": "jump-squats",
+     "name": "Squat jumps"
+    }
+   },
+   "faces": {
+    "J": {
+     "id": "wall-sit",
+     "name": "Wall sit",
+     "count": 60,
+     "unit": "seconds"
+    },
+    "Q": {
+     "id": "plank",
+     "name": "Plank",
+     "count": 60,
+     "unit": "seconds"
+    },
+    "K": {
+     "id": "burpees",
+     "name": "Burpees",
+     "count": 10
+    },
+    "A": {
+     "id": "jump-rope",
+     "name": "Jump rope",
+     "count": 100
+    }
+   },
+   "jokers": [
+    {
+     "id": "plank-up-downs",
+     "name": "Plank up-downs",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "fullbodystrength",
+   "name": "Full Body: Strength",
+   "description": "Strength from top to toe. A kettlebell, dumbbells, a barbell and a jump rope needed.",
+   "productID": "com.myrberg.repdeck.deck8",
+   "published": true,
+   "numbers": {
+    "2": {
+     "id": "kb-swings-double",
+     "name": "Kettlebell swings (double reps)"
+    },
+    "3": {
+     "id": "renegade-rows",
+     "name": "Renegade rows (Dumbbell)"
+    },
+    "4": {
+     "id": "front-squats-barbell",
+     "name": "Front squats (Barbell)"
+    },
+    "5": {
+     "id": "hammer-curls",
+     "name": "Hammer curls (Dumbbell)"
+    },
+    "6": {
+     "id": "db-snatch",
+     "name": "Snatch (Dumbbell)"
+    },
+    "7": {
+     "id": "kb-rows",
+     "name": "Kettlebell rows"
+    },
+    "8": {
+     "id": "tricep-extensions",
+     "name": "Tricep extensions"
+    },
+    "9": {
+     "id": "around-the-world",
+     "name": "Around the world (Kettlebell)"
+    },
+    "10": {
+     "id": "kb-march",
+     "name": "Kettlebell march (per arm)"
+    }
+   },
+   "faces": {
+    "J": {
+     "id": "kb-swings",
+     "name": "Kettlebell swings",
+     "count": 20
+    },
+    "Q": {
+     "id": "burpees",
+     "name": "Burpees",
+     "count": 10
+    },
+    "K": {
+     "id": "wall-sit",
+     "name": "Wall sit",
+     "count": 60,
+     "unit": "seconds"
+    },
+    "A": {
+     "id": "jump-rope",
+     "name": "Jump rope",
+     "count": 100
+    }
+   },
+   "jokers": [
+    {
+     "id": "devil-press",
+     "name": "Devil press (Dumbbell)",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "id": "highcardio",
+   "name": "High Cardio",
+   "description": "Jump, sprint and sweat. A low box and a jump rope needed.",
+   "productID": "com.myrberg.repdeck.deck4",
+   "published": true,
+   "numbers": {
+    "2": {
+     "id": "jumping-jacks",
+     "name": "Jumping jacks"
+    },
+    "3": {
+     "id": "jump-squats",
+     "name": "Squat jumps"
+    },
+    "4": {
+     "id": "burpees",
+     "name": "Burpees"
+    },
+    "5": {
+     "id": "mountain-climbers",
+     "name": "Mountain climbers"
+    },
+    "6": {
+     "id": "high-knees",
+     "name": "High knees (per leg)"
+    },
+    "7": {
+     "id": "box-jumps",
+     "name": "Box jumps"
+    },
+    "8": {
+     "id": "jump-lunges",
+     "name": "Jump lunges"
+    },
+    "9": {
+     "id": "box-jump-overs",
+     "name": "Box jump overs"
+    },
+    "10": {
+     "id": "burpee-box-jumps",
+     "name": "Burpee + jump onto low box"
+    }
+   },
+   "faces": {
+    "J": {
+     "id": "jump-rope",
+     "name": "Jump rope",
+     "count": 100
+    },
+    "Q": {
+     "id": "tuck-jumps",
+     "name": "Tuck jumps",
+     "count": 20
+    },
+    "K": {
+     "id": "burpees",
+     "name": "Burpees",
+     "count": 10
+    },
+    "A": {
+     "id": "jumping-jacks",
+     "name": "Jumping jacks",
+     "count": 60,
+     "unit": "seconds"
+    }
+   },
+   "jokers": [
+    {
+     "id": "burpee-tuck-jumps",
+     "name": "Burpee tuck jumps",
+     "count": 10
+    }
+   ]
   }
  ],
  "bundles": []
