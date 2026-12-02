@@ -57,6 +57,6 @@ Then run `python3 build_catalog.py` and push, as for decks.
 | `com.myrberg.repdeck.deck6` | Booty & Legs |
 | `com.myrberg.repdeck.deck7` | Full Body: Home |
 | `com.myrberg.repdeck.deck8` | Full Body: Strength |
-| `com.myrberg.repdeck.bundle1` | All Decks Bundle (decks 1–8) |
+| `com.myrberg.repdeck.bundle1` | 8-Deck Bundle (decks 1–8, a fixed set: never add new decks to it) |
 
 Keep each product ID pointing at the same deck once it has been sold.

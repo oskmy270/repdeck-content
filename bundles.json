@@ -2,8 +2,8 @@
   "bundles": [
     {
       "productID": "com.myrberg.repdeck.bundle1",
-      "name": "All Decks Bundle",
-      "description": "Every deck in one purchase.",
+      "name": "8-Deck Bundle",
+      "description": "All eight decks in one purchase: Classic, Focus Arms and Core, Focus Arms and Glutes, High Cardio, Abs Extravaganza, Booty & Legs, Full Body: Home and Full Body: Strength.",
       "deckIDs": [
         "classic",
         "armsandcore",
@@ -14,7 +14,7 @@
         "fullbodyhome",
         "fullbodystrength"
       ],
-      "published": false
+      "published": true
     }
   ]
 }

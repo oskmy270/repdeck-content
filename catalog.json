@@ -513,7 +513,24 @@
    ]
   }
  ],
- "bundles": [],
+ "bundles": [
+  {
+   "productID": "com.myrberg.repdeck.bundle1",
+   "name": "8-Deck Bundle",
+   "description": "All eight decks in one purchase: Classic, Focus Arms and Core, Focus Arms and Glutes, High Cardio, Abs Extravaganza, Booty & Legs, Full Body: Home and Full Body: Strength.",
+   "deckIDs": [
+    "classic",
+    "armsandcore",
+    "armsandglutes",
+    "highcardio",
+    "absextravaganza",
+    "bootylegs",
+    "fullbodyhome",
+    "fullbodystrength"
+   ],
+   "published": true
+  }
+ ],
  "exercises": {
   "arm-circles": {
    "tip": "Arms straight out to the sides at shoulder height. Draw small circles forward, then backward, without dropping the arms."
