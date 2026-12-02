@@ -68,6 +68,73 @@
      "count": 20
     }
    }
+  },
+  {
+   "id": "fullbodydumbbell",
+   "name": "Full Body Dumbbell",
+   "description": "Full-body strength. Dumbbells needed.",
+   "productID": "com.myrberg.repdeck.deck3",
+   "published": true,
+   "numbers": {
+    "2": {
+     "id": "halos",
+     "name": "Halos"
+    },
+    "3": {
+     "id": "frog-squats",
+     "name": "Frog squats"
+    },
+    "4": {
+     "id": "tricep-dips",
+     "name": "Tricep dips"
+    },
+    "5": {
+     "id": "sumo-squat-pulses",
+     "name": "Sumo squat pulses (Dumbbell)"
+    },
+    "6": {
+     "id": "front-raises",
+     "name": "Front raises (Dumbbell)"
+    },
+    "7": {
+     "id": "reverse-lunges",
+     "name": "Reverse lunges"
+    },
+    "8": {
+     "id": "hammer-curls",
+     "name": "Hammer curls (Dumbbell)"
+    },
+    "9": {
+     "id": "squat-partials-jump",
+     "name": "Squat partials + jump"
+    },
+    "10": {
+     "id": "shoulder-press",
+     "name": "Shoulder press (Dumbbell)"
+    }
+   },
+   "faces": {
+    "J": {
+     "id": "burpees",
+     "name": "Burpees",
+     "count": 10
+    },
+    "Q": {
+     "id": "calf-raises",
+     "name": "Calf raises",
+     "count": 100
+    },
+    "K": {
+     "id": "devil-press",
+     "name": "Devil press (Dumbbell)",
+     "count": 5
+    },
+    "A": {
+     "id": "inchworm",
+     "name": "Inchworm",
+     "count": 10
+    }
+   }
   }
  ],
  "bundles": []
