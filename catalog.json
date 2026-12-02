@@ -70,9 +70,9 @@
    }
   },
   {
-   "id": "fullbodydumbbell",
-   "name": "Full Body Dumbbell",
-   "description": "Full-body strength. Dumbbells needed.",
+   "id": "armsandglutes",
+   "name": "Focus Arms and Glutes",
+   "description": "Arms, legs and glutes. Dumbbells needed.",
    "productID": "com.myrberg.repdeck.deck3",
    "published": true,
    "numbers": {
