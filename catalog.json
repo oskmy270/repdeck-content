@@ -1,4 +1,74 @@
 {
- "decks": [],
+ "decks": [
+  {
+   "id": "armsandcore",
+   "name": "Focus Arms and Core",
+   "description": "Work those abs, Kettlebell and Dumbbells needed",
+   "productID": "com.myrberg.repdeck.deck2",
+   "published": true,
+   "numbers": {
+    "2": {
+     "id": "plank-taps",
+     "name": "Plank Taps (per side)"
+    },
+    "3": {
+     "id": "triceps-dips",
+     "name": "Triceps Dips"
+    },
+    "4": {
+     "id": "around-the-world",
+     "name": "Around the World (Kettlebell)"
+    },
+    "5": {
+     "id": "shoulder-press",
+     "name": "Shoulder Press (Dumbbell)"
+    },
+    "6": {
+     "id": "crunches",
+     "name": "Crunches"
+    },
+    "7": {
+     "id": "hammer-curls",
+     "name": "Hammer Curls (Dumbbell)"
+    },
+    "8": {
+     "id": "side-plank",
+     "name": "Side plank"
+    },
+    "9": {
+     "id": "pushups",
+     "name": "Pushups"
+    },
+    "10": {
+     "id": "knee-tucks",
+     "name": "Seated Knee Tucks"
+    }
+   },
+   "faces": {
+    "J": {
+     "id": "arm-circles",
+     "name": "Arm Circles",
+     "count": 60,
+     "unit": "seconds"
+    },
+    "Q": {
+     "id": "inchworm",
+     "name": "Inchworm",
+     "count": 10
+    },
+    "K": {
+     "id": "penguin",
+     "name": "Penguin Taps",
+     "count": 60,
+     "unit": "seconds"
+    },
+    "A": {
+     "id": "bicycle-crunch",
+     "name": "Bicycle Crunch",
+     "count": 20
+    }
+   }
+  }
+ ],
  "bundles": []
 }
