@@ -1,0 +1,288 @@
+{
+  "exercises": {
+    "arm-circles": {
+      "name": "Arm circles",
+      "tip": "Arms straight out to the sides at shoulder height. Draw small circles forward, then backward, without dropping the arms."
+    },
+    "around-the-world": {
+      "name": "Around the world (Kettlebell)",
+      "tip": "Stand tall and pass the kettlebell around your waist from hand to hand. Keep the hips still and the core tight; switch direction halfway."
+    },
+    "bent-leg-jackknives": {
+      "name": "Bent-leg jackknives",
+      "tip": "Sit on the floor, lean back on your hands with feet lifted. Pull knees to chest while you lean in, then extend legs and lean back again."
+    },
+    "bicycle-crunch": {
+      "name": "Bicycle crunch",
+      "tip": "Lie on your back, hands by your ears. Bring right elbow toward left knee while the right leg extends, then switch sides in a pedalling motion. Each side counts as one."
+    },
+    "bicycle-crunches": {
+      "name": "Bicycle crunches",
+      "tip": "Lie on your back, hands by your ears. Bring right elbow toward left knee while the right leg extends, then switch sides in a pedalling motion. Each side counts as one."
+    },
+    "box-jump-overs": {
+      "name": "Box jump overs",
+      "tip": "Stand beside a low box, jump up onto it (or over it) and land softly on the other side. Turn around and go back. Each crossing counts as one."
+    },
+    "box-jumps": {
+      "name": "Box jumps",
+      "tip": "Stand in front of a sturdy box, swing your arms and jump up, landing softly with both feet. Stand up tall, then step down."
+    },
+    "bulgarian-split-squats": {
+      "name": "Bulgarian split squats",
+      "tip": "Rear foot on a bench or chair behind you. Lower until the front thigh is about level with the floor, then push up through the front heel. Do half the reps on each leg."
+    },
+    "burpee-box-jumps": {
+      "name": "Burpee + jump onto low box",
+      "tip": "Do a burpee in front of a low box, then jump up onto the box, stand tall and step down."
+    },
+    "burpee-tuck-jumps": {
+      "name": "Burpee tuck jumps",
+      "tip": "Do a burpee, and instead of a normal jump at the top, jump and pull both knees toward your chest. Land softly."
+    },
+    "burpees": {
+      "name": "Burpees",
+      "tip": "From standing, squat and put your hands on the floor, jump the feet back to a plank, chest to the floor, jump the feet back in and jump up with hands over your head."
+    },
+    "calf-raises": {
+      "name": "Calf raises",
+      "tip": "Stand tall, rise up onto your toes as high as you can, pause, and lower slowly. Hold on to something for balance if needed."
+    },
+    "crunches": {
+      "name": "Crunches",
+      "tip": "Lie on your back with knees bent and hands by your ears. Curl your shoulders off the floor by tightening the abs, then lower slowly."
+    },
+    "curtsey-lunges": {
+      "name": "Curtsey lunges",
+      "tip": "Step one leg diagonally behind the other, as in a curtsey, and bend both knees. Push back to standing and switch sides."
+    },
+    "db-snatch": {
+      "name": "Snatch (Dumbbell)",
+      "tip": "Dumbbell between your feet. Push the hips back, grab it, then drive up explosively and pull the dumbbell straight overhead in one movement. Switch arms halfway."
+    },
+    "db-step-ups": {
+      "name": "Step-ups (Dumbbell)",
+      "tip": "Holding dumbbells, step up onto a box or step with one foot, stand tall, and step down. Alternate legs."
+    },
+    "devil-press": {
+      "name": "Devil press (Dumbbell)",
+      "tip": "With a dumbbell in each hand, do a burpee with your hands on the dumbbells. Jump the feet in, then swing the dumbbells from the floor all the way overhead in one movement."
+    },
+    "donkey-kicks": {
+      "name": "Donkey kicks",
+      "tip": "On hands and knees, keep the knee bent and press one foot up toward the ceiling by squeezing the glute. Lower and repeat; switch legs halfway."
+    },
+    "fire-hydrants": {
+      "name": "Fire hydrants (per side)",
+      "tip": "On hands and knees, lift one bent knee out to the side to hip height, keeping the hips level. Lower with control. The amount is per side."
+    },
+    "frog-squats": {
+      "name": "Frog squats",
+      "tip": "Wide stance, toes out. Squat deep with your elbows inside your knees, then rise only halfway and sink back down, keeping tension in the legs."
+    },
+    "front-raises": {
+      "name": "Front raises (Dumbbell)",
+      "tip": "Hold dumbbells in front of your thighs. With straight arms, raise them forward to shoulder height, then lower slowly. No swinging."
+    },
+    "front-squats-barbell": {
+      "name": "Front squats (Barbell)",
+      "tip": "Rest the barbell on the front of your shoulders, elbows high. Squat down with your chest up, then stand up through your heels."
+    },
+    "front-squats-db": {
+      "name": "Front squats (Dumbbell)",
+      "tip": "Hold dumbbells at your shoulders, elbows forward. Squat down with your chest up, then stand up through your heels."
+    },
+    "glute-bridges": {
+      "name": "Glute bridges",
+      "tip": "Lie on your back, knees bent, feet flat. Push through your heels and lift your hips until body and thighs are in a line, squeeze, and lower."
+    },
+    "glute-bridges-band": {
+      "name": "Glute bridges with band",
+      "tip": "Band just above your knees. Lie on your back, knees bent, and lift your hips while pressing the knees out against the band. Squeeze at the top and lower."
+    },
+    "halos": {
+      "name": "Halos",
+      "tip": "Hold a kettlebell or dumbbell by the handle at chest height and circle it around your head, close to your neck. Keep the core tight; switch direction halfway."
+    },
+    "hammer-curls": {
+      "name": "Hammer curls (Dumbbell)",
+      "tip": "Hold dumbbells with palms facing each other. Curl them up toward your shoulders, keeping elbows by your sides, and lower slowly."
+    },
+    "high-knees": {
+      "name": "High knees (per leg)",
+      "tip": "Run on the spot, driving each knee up to hip height and pumping your arms. Count each knee."
+    },
+    "hindu-pushups": {
+      "name": "Hindu push-ups",
+      "tip": "Start in a downward-dog position, hips high. Swoop your chest down close to the floor and forward up into an upward dog, then push back to the start."
+    },
+    "inchworm": {
+      "name": "Inchworm",
+      "tip": "Stand, bend forward and put your hands on the floor. Walk the hands out to a plank, then walk them back to your feet and stand up."
+    },
+    "jump-lunges": {
+      "name": "Jump lunges",
+      "tip": "From a lunge, jump up and switch legs in the air, landing softly in a lunge with the other leg forward. Each landing counts as one."
+    },
+    "jump-rope": {
+      "name": "Jump rope",
+      "tip": "Skip with a jump rope, small jumps on the balls of the feet. No rope? Do the same movement without one. Count each jump."
+    },
+    "jump-squats": {
+      "name": "Squat jumps",
+      "tip": "Squat down, then jump up explosively. Land softly with bent knees and go straight into the next squat."
+    },
+    "jumping-jacks": {
+      "name": "Jumping jacks",
+      "tip": "Jump the feet out wide while the arms go up over your head, then jump back together with arms down."
+    },
+    "kb-march": {
+      "name": "Kettlebell march (per arm)",
+      "tip": "Hold a kettlebell in one hand, at your side or at your shoulder. March on the spot, lifting the knees high while keeping your body upright. The amount is per arm."
+    },
+    "kb-rows": {
+      "name": "Kettlebell rows",
+      "tip": "Hinge forward with a flat back, kettlebell hanging from one hand. Pull it up to your hip, elbow close to the body, and lower. Switch arms halfway."
+    },
+    "kb-swings": {
+      "name": "Kettlebell swings",
+      "tip": "Feet wide, kettlebell in both hands. Hinge at the hips to swing it back between your legs, then snap the hips forward to swing it up to chest height."
+    },
+    "kb-swings-double": {
+      "name": "Kettlebell swings (double reps)",
+      "tip": "Kettlebell swings, and the card counts double: 10 on the card means 20 swings. Hinge at the hips and snap them forward to swing the bell to chest height."
+    },
+    "knee-tucks": {
+      "name": "Knee tucks",
+      "tip": "Sit on the floor and lean back on your hands. Pull your knees toward your chest, then extend the legs out without touching the floor."
+    },
+    "leg-lowers-knee-tuck": {
+      "name": "Leg lowers with knee tuck",
+      "tip": "Lie on your back, legs straight up. Lower the legs slowly toward the floor, then bend the knees and pull them back in toward your chest."
+    },
+    "leg-raises": {
+      "name": "Leg raises",
+      "tip": "Lie on your back with straight legs. Lift the legs up to vertical and lower them slowly without letting the feet touch the floor. Keep your lower back pressed down."
+    },
+    "lunge-chops": {
+      "name": "Lunge chops",
+      "tip": "Step into a lunge while bringing your hands, or a light weight, diagonally down across your body toward the front knee. Step back and switch sides."
+    },
+    "lunges": {
+      "name": "Lunges",
+      "tip": "Step forward and lower until both knees are bent at about 90 degrees, then push back to standing. Alternate legs."
+    },
+    "mountain-climbers": {
+      "name": "Mountain climbers",
+      "tip": "In a plank position, drive one knee toward your chest, then switch legs quickly, like running. Count each knee."
+    },
+    "penguin": {
+      "name": "Penguin taps",
+      "tip": "Lie on your back with knees bent, shoulders slightly lifted. Reach your right hand to your right heel, then left to left, side to side. Each touch counts."
+    },
+    "plank": {
+      "name": "Plank",
+      "tip": "Forearms on the floor, body straight from head to heels. Tighten your abs and glutes and hold. Don't let the hips sag or rise."
+    },
+    "plank-dips": {
+      "name": "Plank dips",
+      "tip": "In a forearm plank, rotate your hips and dip one hip toward the floor, then the other. Each dip counts as one."
+    },
+    "plank-taps": {
+      "name": "Plank taps (per side)",
+      "tip": "In a high plank, lift one hand and tap the opposite shoulder, then switch. Keep the hips still. The amount is per side."
+    },
+    "plank-twists": {
+      "name": "Plank twists",
+      "tip": "In a high plank, rotate up into a side plank with one arm reaching to the ceiling, then come back and rotate to the other side."
+    },
+    "plank-up-downs": {
+      "name": "Plank up-downs",
+      "tip": "Start in a forearm plank. Push up onto one hand, then the other, into a high plank, then lower back down one arm at a time."
+    },
+    "pushups": {
+      "name": "Push-ups",
+      "tip": "Hands a little wider than shoulders, body straight. Lower your chest toward the floor and push back up. Do them on your knees if needed."
+    },
+    "renegade-rows": {
+      "name": "Renegade rows (Dumbbell)",
+      "tip": "In a high plank with your hands on dumbbells, row one dumbbell up to your hip while keeping the hips still, put it down and row the other."
+    },
+    "reverse-lunges": {
+      "name": "Reverse lunges",
+      "tip": "Step one leg back and lower until both knees are bent at about 90 degrees, then push back to standing. Alternate legs."
+    },
+    "russian-twists": {
+      "name": "Russian twists",
+      "tip": "Sit leaning slightly back with feet lifted or on the floor. Rotate your upper body to touch the floor beside one hip, then the other. Each touch counts."
+    },
+    "shoulder-press": {
+      "name": "Shoulder press (Dumbbell)",
+      "tip": "Dumbbells at shoulder height, palms forward. Press them straight overhead until the arms are straight, then lower with control."
+    },
+    "side-lunges": {
+      "name": "Lateral lunges",
+      "tip": "Take a big step to the side and sit back into that hip while the other leg stays straight. Push back to standing and alternate sides."
+    },
+    "side-plank": {
+      "name": "Side plank",
+      "tip": "Lie on your side, prop yourself up on your forearm and lift the hips so your body is a straight line. Hold, and switch sides halfway."
+    },
+    "situps": {
+      "name": "Sit-ups",
+      "tip": "Lie on your back with knees bent and feet on the floor. Roll up all the way to sitting, then lower slowly back down."
+    },
+    "situps-ball": {
+      "name": "Sit-ups with ball",
+      "tip": "Sit-ups holding an exercise ball against your chest or overhead. Roll all the way up and lower slowly."
+    },
+    "situps-plate": {
+      "name": "Sit-ups with plate (right, middle, left)",
+      "tip": "Hold a weight plate at your chest. Sit up and press the plate out to the right, then do the next one to the middle and the next to the left, and repeat."
+    },
+    "squat-partials-jump": {
+      "name": "Squat partials + jump",
+      "tip": "Squat down and do a few small pulses in the bottom half, then jump up explosively. Land softly and repeat."
+    },
+    "squats": {
+      "name": "Squats",
+      "tip": "Feet shoulder-width apart. Push the hips back and bend the knees until the thighs are about level with the floor, chest up, then stand up."
+    },
+    "squats-twist": {
+      "name": "Squats with twist",
+      "tip": "Do a squat, and as you stand up, twist your upper body to one side. Alternate sides each rep."
+    },
+    "sumo-squat-calf-raise": {
+      "name": "Sumo squats with calf raise",
+      "tip": "Wide stance, toes out. Squat down, stand up, and finish by rising up onto your toes before the next squat."
+    },
+    "sumo-squat-pulses": {
+      "name": "Sumo squat pulses (Dumbbell)",
+      "tip": "Wide stance, toes out, holding a dumbbell between your legs. Sink into a deep squat and pulse up and down a few centimetres without standing up."
+    },
+    "tricep-dips": {
+      "name": "Tricep dips",
+      "tip": "Hands on the edge of a chair or bench behind you. Bend the elbows to lower your body, then press back up. Bend the knees to make it easier."
+    },
+    "tricep-extensions": {
+      "name": "Tricep extensions",
+      "tip": "Hold a dumbbell overhead with both hands. Bend the elbows to lower it behind your head, then straighten the arms again. Keep the elbows pointing forward."
+    },
+    "triceps-dips": {
+      "name": "Triceps dips",
+      "tip": "Hands on the edge of a chair or bench behind you. Bend the elbows to lower your body, then press back up. Bend the knees to make it easier."
+    },
+    "tuck-jumps": {
+      "name": "Tuck jumps",
+      "tip": "Jump straight up and pull both knees toward your chest at the top. Land softly and go straight into the next jump."
+    },
+    "v-ups": {
+      "name": "V-ups",
+      "tip": "Lie flat with arms overhead. Lift your legs and upper body at the same time to touch your toes, making a V, then lower slowly."
+    },
+    "wall-sit": {
+      "name": "Wall sit",
+      "tip": "Back against a wall, slide down until your knees are bent at about 90 degrees, as if sitting on a chair. Hold."
+    }
+  }
+}

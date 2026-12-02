@@ -77,9 +77,24 @@ def main():
         if unknown:
             sys.exit(f"Bundle {bundle.get('productID')}: unknown deck ids {unknown}")
 
-    catalog = {"decks": decks, "bundles": bundles}
+    # Exercise tips: shown in the app under the (i) button, next to a link to exercises.html#<id>.
+    exercises = json.loads((ROOT / "exercises.json").read_text(encoding="utf-8")).get("exercises", {})
+    for key, info in exercises.items():
+        if not isinstance(info.get("tip"), str) or not info["tip"].strip():
+            sys.exit(f"exercises.json: \"{key}\" needs a \"tip\"")
+    page = (ROOT / "exercises.html").read_text(encoding="utf-8")
+    for deck in decks:
+        entries = list(deck["numbers"].values()) + list(deck["faces"].values()) + deck.get("jokers", [])
+        for entry in entries:
+            if entry["id"] not in exercises:
+                print(f"  note: {deck['id']}: no tip for \"{entry['id']}\" in exercises.json")
+            if f'id="{entry["id"]}"' not in page:
+                print(f"  note: {deck['id']}: no section for \"{entry['id']}\" in exercises.html")
+
+    catalog = {"decks": decks, "bundles": bundles,
+               "exercises": {key: {"tip": info["tip"]} for key, info in exercises.items()}}
     (ROOT / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"catalog.json: {len(decks)} decks, {len(bundles)} bundles")
+    print(f"catalog.json: {len(decks)} decks, {len(bundles)} bundles, {len(exercises)} exercise tips")
 
 
 if __name__ == "__main__":
