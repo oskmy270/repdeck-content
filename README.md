@@ -23,7 +23,7 @@ Classic is built into the app and isn't listed here.
 
 ## A new deck goes on sale
 
-1. Give the deck the next product ID, e.g. `com.myrberg.repdeck.deck7`.
+1. Give the deck the next product ID, e.g. `com.myrberg.repdeck.deck9`.
 2. In App Store Connect, create a Non-Consumable with that product ID, a price, a display name,
    a description and a review screenshot, and submit it for review.
 3. Keep `"published": false` in the deck file until Apple approves the purchase, then set it to
